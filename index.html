@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portofolio Marsha</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* Tema Pink Coquette */
+:root{--pink:#f8c8dc;--blush:#ffe8f1;--rose:#b83b73;--deep:#7a2e52;--cream:#fffafc}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Quicksand,Arial,sans-serif;font-weight:500;color:var(--deep);line-height:1.7;overflow-x:hidden;
+ background-color:var(--blush);background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.55) 0 26px,transparent 26px 52px)}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.3}
+.script{font-family:'Great Vibes',cursive;font-weight:400}
+header,.hero-head{position:relative;text-align:center;padding:55px 20px 65px;background:linear-gradient(160deg,#fbd5e6,var(--pink));
+ -webkit-mask:radial-gradient(14px at 50% 100%,#0000 98%,#000) 50% 0/32px 100%;mask:radial-gradient(14px at 50% 100%,#0000 98%,#000) 50% 0/32px 100%}
+header h1,.hero-head h1{margin:0;font-size:clamp(42px,10vw,72px);color:var(--deep)}
+.bow{width:90px;display:block;margin:0 auto 6px;animation:sway 3s ease-in-out infinite}
+.card{background:var(--cream);max-width:720px;margin:34px auto;padding:30px 24px;border-radius:28px;border:2px solid var(--pink);
+ outline:2px dashed #ee9cc0;outline-offset:-10px;box-shadow:0 10px 28px rgba(184,59,115,.14)}
+@media(max-width:760px){.card{margin-left:14px;margin-right:14px}}
+.center{text-align:center}
+h2{text-align:center;color:var(--rose);font-size:28px;margin:0 0 10px}
+.item{background:#fff0f6;border:1.5px solid var(--pink);border-radius:20px;padding:18px 20px;margin:18px 0;transition:transform .25s,box-shadow .25s}
+.item:hover{transform:translateY(-4px);box-shadow:0 10px 20px rgba(184,59,115,.15)}
+.item h3{margin:4px 0;color:var(--rose)}
+.btn{display:inline-block;font:700 14px Quicksand,Arial,sans-serif;background:var(--rose);color:#fff;border:2px solid var(--rose);padding:9px 18px;border-radius:30px;text-decoration:none;cursor:pointer}
+.btn.soft{background:#fff;color:var(--rose);border-color:var(--pink)}
+.btn:hover{filter:brightness(1.08)}
+.label{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--rose)}
+footer{background:var(--deep);color:#fff;text-align:center;padding:22px 15px;margin-top:40px;font-size:14px}
+footer a{color:var(--pink)}
+.fall{position:fixed;top:-30px;pointer-events:none;z-index:60;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+@keyframes sway{50%{transform:rotate(6deg) scale(1.05)}}
+
+/* Pembuka */
+#gate{display:none;position:fixed;inset:0;z-index:50;background:radial-gradient(circle,#fff2f8,var(--pink));flex-direction:column;align-items:center;justify-content:center;transition:opacity .7s,visibility .7s}
+.js #gate{display:flex}
+#gate.open{opacity:0;visibility:hidden}
+#gate button{background:none;border:0;cursor:pointer;width:200px}
+#gate p{font:400 34px 'Great Vibes',cursive}
+
+/* Profil */
+.photo{position:relative;width:180px;height:180px;margin:0 auto 18px;border:0;background:none;padding:0;cursor:pointer;display:block}
+.photo img,.photo .initial{width:180px;height:180px;border-radius:50%;object-fit:cover;border:6px solid #fff;box-shadow:0 0 0 5px #f59ac0}
+.photo .initial{display:none;align-items:center;justify-content:center;background:var(--pink);font:60px 'Great Vibes',cursive;color:var(--deep)}
+.photo .mini{position:absolute;width:76px;bottom:-14px;left:52px}
+
+/* Kemampuan */
+.bar{height:12px;background:#fbd9e8;border-radius:20px;overflow:hidden}
+.bar i{display:block;height:100%;width:var(--v);border-radius:20px;background:linear-gradient(90deg,#f59ac0,var(--rose))}
+.bar i.play{animation:fill 1.4s ease-out}
+@keyframes fill{from{width:0}}
+.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.contact .btn{display:block;margin:12px 0;padding:14px;border-radius:20px}
+.contact small{display:block;font-weight:500}
+
+/* Halaman proyek */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;width:min(1000px,92%);margin:30px auto}
+.grid .item{background:var(--cream);margin:0;text-align:center}
+.emoji{font-size:52px;background:var(--blush);border-radius:16px;padding:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.tiara{display:block;margin:0 auto -4px;background:none;border:0;font-size:46px;cursor:pointer;animation:sway 3s ease-in-out infinite}
+.atas{position:fixed;right:16px;bottom:16px;z-index:40;width:46px;height:46px;border-radius:50%;background:var(--rose);color:#fff;border:3px solid #fff;text-decoration:none;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 6px 14px rgba(122,46,82,.35)}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+<div id="gate"><button id="buka" aria-label="Buka portofolio"><svg class="bow" viewBox="0 0 120 80" aria-hidden="true"><g fill="#f59ac0" stroke="#c94f86" stroke-width="2" stroke-linejoin="round"><path d="M54 36C38 12 12 6 8 22s8 36 46 20z"/><path d="M66 36c16-24 42-30 46-14s-8 36-46 20z"/><path d="M54 44L34 74l13-3 6 8 9-33z"/><path d="M66 44l20 30-13-3-6 8-9-33z"/><rect x="49" y="31" width="22" height="19" rx="8"/></g></svg></button><p>Sentuh pita ♡</p></div>
+
+<header><svg class="bow" viewBox="0 0 120 80" aria-hidden="true"><g fill="#f59ac0" stroke="#c94f86" stroke-width="2" stroke-linejoin="round"><path d="M54 36C38 12 12 6 8 22s8 36 46 20z"/><path d="M66 36c16-24 42-30 46-14s-8 36-46 20z"/><path d="M54 44L34 74l13-3 6 8 9-33z"/><path d="M66 44l20 30-13-3-6 8-9-33z"/><rect x="49" y="31" width="22" height="19" rx="8"/></g></svg><h1 class="script">Portofolio Saya</h1><p>Pelajar | Calon Web Developer</p></header>
+
+<section class="card center">
+<button class="tiara" id="tiara" aria-label="Sentuh tiara">👑</button>
+<button class="photo" id="foto" aria-label="Sentuh foto">
+<img src="marsha.jpg" alt="Foto profil Marsha" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="initial">M</span><svg class="mini" viewBox="0 0 120 80" aria-hidden="true"><g fill="#f59ac0" stroke="#c94f86" stroke-width="2" stroke-linejoin="round"><path d="M54 36C38 12 12 6 8 22s8 36 46 20z"/><path d="M66 36c16-24 42-30 46-14s-8 36-46 20z"/><path d="M54 44L34 74l13-3 6 8 9-33z"/><path d="M66 44l20 30-13-3-6 8-9-33z"/><rect x="49" y="31" width="22" height="19" rx="8"/></g></svg></button>
+<small>Sentuh tiara atau fotoku ✨</small>
+<h2>Marsha Anindya Putri</h2>
+<p>Halo! Saya Marsha Anindya Putri, seorang pelajar yang memiliki ketertarikan pada berbagai bidang, dan hal-hal baru. Saya senang mendengarkan musik, menari, serta mengeksplorasi tempat dan pengalaman baru. Saya juga memiliki kemampuan berkomunikasi, bekerja sama dalam tim, dan mudah beradaptasi dengan lingkungan baru.</p>
+</section>
+
+<section class="card">
+<h2>🎀 Kemampuan Akademik</h2>
+<p class="center">Mata pelajaran yang saya pelajari dan kembangkan selama menempuh pendidikan di SMA. Sentuh kartu untuk mengulang animasinya.</p>
+<p class="center"><button class="btn" id="ulang">Ulangi animasi</button></p>
+<div class="item skill"><h3>📐 Matematika</h3><p>Mampu memahami konsep matematika, melakukan perhitungan, dan menyelesaikan soal.</p><div class="bar"><i style="--v:80%"></i></div><small>Contoh penguasaan: 80%</small><br><button class="btn soft">Ulangi animasi</button></div>
+<div class="item skill"><h3>📚 Bahasa Indonesia</h3><p>Mampu memahami bacaan, menulis teks, dan menyampaikan pendapat dengan baik.</p><div class="bar"><i style="--v:90%"></i></div><small>Contoh penguasaan: 90%</small><br><button class="btn soft">Ulangi animasi</button></div>
+<div class="item skill"><h3>🌎 Bahasa Inggris</h3><p>Mampu memahami kosakata, membaca teks, dan melakukan percakapan sederhana.</p><div class="bar"><i style="--v:90%"></i></div><small>Contoh penguasaan: 90%</small><br><button class="btn soft">Ulangi animasi</button></div>
+<div class="item skill"><h3>💻 Informatika</h3><p>Memahami dasar komputer, algoritma, serta membuat halaman web dengan HTML dan CSS.</p><div class="bar"><i style="--v:85%"></i></div><small>Contoh penguasaan: 85%</small><br><button class="btn soft">Ulangi animasi</button></div>
+</section>
+
+<section class="card">
+<h2>🎀 Proyek dan Karya Saya</h2>
+<p class="center">Berikut beberapa proyek dan karya yang saya kerjakan selama belajar di SMA.</p>
+<div class="filters"><button class="btn soft" data-f="all">Semua</button><button class="btn soft" data-f="seni">Seni Budaya</button><button class="btn soft" data-f="info">Informatika</button><button class="btn soft" data-f="ipa">IPA</button></div>
+<div class="item project" data-cat="seni"><span class="label">Seni Budaya</span><h3>Karya Seni Budaya &amp; Prakarya</h3><p>Dokumentasi tari, prakarya tas kain, dan penampilan theater.</p><p><small>Kemampuan: tari, prakarya, theater.</small></p><a class="btn" href="seni.html">Lihat Proyek ♡</a></div>
+<div class="item project" data-cat="info"><span class="label">Informatika</span><h3>Proyek Informatika Saya</h3><p>Kumpulan proyek dan latihan pemrograman, elektronika, dan teknologi.</p><p><small>Kemampuan: HTML, CSS, Arduino.</small></p><a class="btn" href="projek1.html">Lihat Proyek ♡</a></div>
+<div class="item project" data-cat="ipa"><span class="label">IPA / Biologi</span><h3>Praktik Kimia dan Biologi</h3><p>Dokumentasi praktik model molekul, demonstrasi pembakaran, dan pengamatan dengan mikroskop.</p><p><small>Kemampuan: pengamatan, eksperimen, kerja sama.</small></p><a class="btn" href="ipa.html">Lihat Karya ♡</a></div>
+</section>
+
+<section class="card center contact">
+<h2>💌 Hubungi Saya</h2>
+<p>Terima kasih sudah mengunjungi portofolio saya. Mari terhubung dan berbagi ide bersama!</p>
+<a class="btn" href="https://wa.me/6281936628570" target="_blank" rel="noopener noreferrer">💬 WhatsApp<small>Chat langsung dengan saya</small></a>
+<a class="btn" href="https://www.instagram.com/mrsha.ndya?evlk=M3U4MHJkMnk2N2xy" target="_blank" rel="noopener noreferrer">📸 Instagram<small>Lihat aktivitas dan karya saya</small></a>
+<a class="btn" href="mailto:marshaputri180109@gmail.com">✉️ Email<small>Kirim pesan melalui email</small></a>
+</section>
+
+<a class="atas" href="#" aria-label="Kembali ke atas">↑</a>
+<footer>&copy; 2026 Marsha Anindya Putri. Dibuat dengan HTML dan CSS.<br><a href="#">Kembali ke atas ↑</a></footer>
+<script>
+function hujan(n){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ for(let i=0;i<n;i++){const s=document.createElement('span');s.className='fall';s.textContent=['🎀','🩷','🌸','✨'][i%4];
+ s.style.left=Math.random()*95+'vw';s.style.fontSize=14+Math.random()*16+'px';s.style.animationDuration=3+Math.random()*3+'s';
+ document.body.appendChild(s);setTimeout(()=>s.remove(),6500);}}
+const gate=document.getElementById('gate');
+function play(el){el.classList.remove('play');void el.offsetWidth;el.classList.add('play');}
+const semua=()=>document.querySelectorAll('.bar i').forEach(play);
+document.getElementById('buka').onclick=()=>{gate.classList.add('open');hujan(36);semua();};
+if(location.hash)gate.classList.add('open');
+document.getElementById('foto').onclick=document.getElementById('tiara').onclick=()=>hujan(24);
+document.getElementById('ulang').onclick=semua;
+document.querySelectorAll('.skill').forEach(c=>c.onclick=()=>play(c.querySelector('i')));
+const tombol=document.querySelectorAll('[data-f]');
+function saring(f){document.querySelectorAll('.project').forEach(p=>p.hidden=f!=='all'&&p.dataset.cat!==f);
+ tombol.forEach(b=>{b.classList.toggle('soft',b.dataset.f!==f);b.setAttribute('aria-pressed',b.dataset.f===f);});}
+tombol.forEach(b=>b.onclick=()=>saring(b.dataset.f));saring('all');
+</script>
+</body>
+</html>
